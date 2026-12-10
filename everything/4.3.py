@@ -1,0 +1,7 @@
+n1 = int(input('First number: '))
+n2 = int(input('Second number: '))
+first = bool(n1 > n2)
+second = bool(n1>0 and n2>0)
+third = bool(n2 != 0)
+fourth = bool(n1/n2==n1//n2)
+print(first,second,third,fourth)

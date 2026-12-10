@@ -1,0 +1,13 @@
+import math
+amount = float(input('The bill amount: '))
+tip = float(input('Tip percentage: '))
+number = int(input('Number of people: '))
+print('Bill amount:', amount)
+print('Tip (%):', tip)
+print('Number of people:', number)
+print('=== Split the Bill ===')
+print(f'Tip: {amount * (tip/100):.2f}')
+print(f'Total: {amount + amount * (tip/100):.2f}')
+print(f'Each pays: {math.ceil((amount+amount*(tip/100))/number)}')
+print(f'Change: {math.ceil((amount+amount*(tip/100))/number)*number - (amount + amount * (tip/100)):.2f}')
+print('======================')
